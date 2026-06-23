@@ -70,7 +70,7 @@ ExecStart=$INSTALL_DIR/venv/bin/python $INSTALL_DIR/containers_running.py
 
 # Resource Limits
 CPUQuota=50%
-MemoryLimit=256M
+MemoryMax=256M
 MemoryHigh=200M
 TasksMax=10
 
